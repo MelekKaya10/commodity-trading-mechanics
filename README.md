@@ -13,9 +13,9 @@ Each notebook starts from a current market question, explains the mechanism, com
 
 ## Key findings (data to 28 December 2026)
 
-- **Form – refining:** the diesel crack (~46 \$/bbl over Brent) sits in the top 12% of its history while gasoline cracks are close to normal: the tightness is in middle distillates.
-- **Space – crude freight:** Brent–WTI (~7.8 \$/bbl) keeps the US → Europe arbitrage open up to ~6 \$/bbl of freight; a hedge cuts the worst-case cargo loss from ~19 M\$ to ~4 M\$.
-- **Space – copper:** the 2026 COMEX premium has unwound; a 15% US tariff would lift the import breakeven from ~275 \$/t to ~2,200 \$/t, widening the no-arbitrage band.
+- **Form – refining:** the diesel crack (~46 USD/bbl over Brent) sits in the top 12% of its history while gasoline cracks are close to normal: the tightness is in middle distillates.
+- **Space – crude freight:** Brent–WTI (~7.8 USD/bbl) keeps the US → Europe arbitrage open up to ~6 USD/bbl of freight; a hedge cuts the worst-case cargo loss from ~19 M USD to ~4 M USD.
+- **Space – copper:** the 2026 COMEX premium has unwound; a 15% US tariff would lift the import breakeven from ~275 USD/t to ~2,200 USD/t, widening the no-arbitrage band.
 - **Time – gas storage:** the summer–winter spread was negative in 5 of 9 gas years, yet storage keeps option value when the curve is flat; volatility is the main driver.
 
 ## How to run
